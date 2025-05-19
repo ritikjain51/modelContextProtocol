@@ -1,1 +1,7 @@
-mcp[cli]
+# Main MCP requirements
+mcp[cli]>=0.1.0
+smolagents>=0.0.2
+textblob>=0.15.3
+gradio>=3.50.0
+gradio[mcp]
+smolagents[mcp]

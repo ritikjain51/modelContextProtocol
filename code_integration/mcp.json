@@ -1,0 +1,28 @@
+{
+  "servers": [
+    {
+      "name": "Remote Client Example",
+      "transport": {
+        "type": "stdio",
+        "command": "python",
+        "args": ["./clients/remote_client.py"]
+      }
+    },
+    {
+      "name": "Local Client Example",
+      "transport": {
+        "type": "stdio",
+        "command": "python",
+        "args": ["./clients/local_client.py"]
+      }
+    },
+    {
+      "name": "Agent Integration Example",
+      "transport": {
+        "type": "stdio",
+        "command": "python",
+        "args": ["./agent_integration.py"]
+      }
+    }
+  ]
+}

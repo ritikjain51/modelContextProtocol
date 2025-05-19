@@ -1,0 +1,20 @@
+{
+  "servers": [
+    {
+      "name": "Gradio MCP Server",
+      "transport": {
+        "type": "stdio",
+        "command": "python",
+        "args": ["./mcp_server.py"]
+      }
+    },
+    {
+      "name": "Gradio UI Server",
+      "transport": {
+        "type": "stdio",
+        "command": "python",
+        "args": ["./server.py"]
+      }
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "servers": [
+    {
+      "name": "Hello World MCP Server",
+      "transport": {
+        "type": "stdio",
+        "command": "python",
+        "args": ["./server.py"]
+      }
+    },
+    {
+      "name": "Calculation Tools",
+      "transport": {
+        "type": "stdio", 
+        "command": "python",
+        "args": ["-c", "from hello_world.tools.calculation import register_calculation_tools; from mcp.server.fastmcp import FastMCP; mcp = FastMCP('CalculationTools'); register_calculation_tools(mcp); mcp.run()"]
+      }
+    },
+    {
+      "name": "Weather Tools",
+      "transport": {
+        "type": "stdio",
+        "command": "python",
+        "args": ["-c", "from hello_world.tools.weather import register_weather_tools; from mcp.server.fastmcp import FastMCP; mcp = FastMCP('WeatherTools'); register_weather_tools(mcp); mcp.run()"]
+      }
+    },
+    {
+      "name": "Greeting Tools",
+      "transport": {
+        "type": "stdio",
+        "command": "python",
+        "args": ["-c", "from hello_world.tools.greeting import register_greeting_tools; from mcp.server.fastmcp import FastMCP; mcp = FastMCP('GreetingTools'); register_greeting_tools(mcp); mcp.run()"]
+      }
+    }
+  ]
+}

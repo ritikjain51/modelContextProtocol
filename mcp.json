@@ -1,0 +1,28 @@
+{
+  "servers": [
+    {
+      "name": "Hello World Suite",
+      "transport": {
+        "type": "stdio",
+        "command": "python",
+        "args": ["./hello_world/server.py"]
+      }
+    },
+    {
+      "name": "Gradio Interface Suite",
+      "transport": {
+        "type": "stdio",
+        "command": "python",
+        "args": ["./gradio_interface/mcp_server.py"]
+      }
+    },
+    {
+      "name": "E2E MCP Suite",
+      "transport": {
+        "type": "stdio",
+        "command": "python",
+        "args": ["./e2e_mcp/server.py"]
+      }
+    }
+  ]
+}

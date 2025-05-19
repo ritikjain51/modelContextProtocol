@@ -1,0 +1,7 @@
+{
+    "mcpServers": {
+        "mcp": {
+            "url": "https://ritikjain51-mcp-gradio-test.hf.space/gradio_api/mcp/sse"
+        }
+    }
+}

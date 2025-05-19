@@ -1,0 +1,47 @@
+{
+  "servers": [
+    {
+      "name": "E2E MCP Server",
+      "transport": {
+        "type": "stdio",
+        "command": "python",
+        "args": [
+          "./server.py"
+        ]
+      }
+    },
+    {
+      "name": "Sentiment Analysis Server",
+      "transport": {
+        "type": "stdio",
+        "command": "python",
+        "args": [
+          "-c",
+          "from e2e_mcp.sentiment_tools import register_sentiment_tool; from mcp.server.fastmcp import FastMCP; mcp = FastMCP('SentimentTools'); register_sentiment_tool(mcp); mcp.run()"
+        ]
+      }
+    },
+    {
+      "name": "File Explorer Server",
+      "transport": {
+        "type": "stdio",
+        "command": "python",
+        "args": [
+          "-c",
+          "from e2e_mcp.file_explorer import register_file_explorer_tools; from mcp.server.fastmcp import FastMCP; mcp = FastMCP('FileExplorerTools'); register_file_explorer_tools(mcp); mcp.run()"
+        ]
+      }
+    },
+    
+      {
+        "gradio": {
+          "command": "npx",
+          "args": [
+            "mcp-remote",
+            "http://localhost:7860/gradio_api/mcp/sse"
+          ]
+        }
+      }
+    
+  ]
+}
